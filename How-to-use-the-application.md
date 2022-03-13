@@ -21,10 +21,10 @@ ___
 ## Features
 Below is the tutorial regarding how to use the core features of the application.
 
-## Game Page
+### Game Page
 
-1. In the main menu of the application, click the training page (bottom left).
-1. The user will be directed to the practice selection page. Select the game tab (at the right) and choose the desired difficulty of the game (easy, medium, or hard).
+1. In the main menu of the application, click the practice page (bottom left).
+1. The user will be directed to the practice selection page. Select the game tab (at the right) and choose the desired difficulty of the game (easy, medium, or hard). Afterward, click the go button.
 
      ![Practice Selection Page](https://user-images.githubusercontent.com/65342796/158051936-811523d9-6aab-4798-bed4-3c78c5d28b08.png)
 
@@ -41,8 +41,24 @@ Below is the tutorial regarding how to use the core features of the application.
      ![Game Page - Evaluation Result](https://user-images.githubusercontent.com/65342796/158052386-cf0a01f8-2a4a-442b-9ef9-4fd2c59ea8ff.png)
 
 
-## Drill Page
+### Drill Page
+1. In the main menu of the application, click the practice page (bottom left).
+1. The user will be directed to the practice selection page. Select the drill tab (at the left) and choose the desired lesson (home row, top row, bottom row, number row, all keys, or common words). Afterward, click the go button.
 
-## User Performance Page
+     ![Practice Selection Page](https://user-images.githubusercontent.com/65342796/158052540-1f13d708-d8bd-4e0d-b5a7-4ea17e7bfef5.png)
 
-## Tutorial Page
+1. The user will be directed to the drill page. A pop-up box will appear to ask for the confirmation of the user to begin the lesson.
+
+     ![Drill Page - Confirmation](https://user-images.githubusercontent.com/65342796/158052676-5fe2be97-17de-4062-a704-24842db3d52b.png)
+
+1. Once the lesson starts, the user can type the displayed words/letters. The system will tell whether or not the user types the current letter correctly or not by giving it a green (if true) or a red (if false) indicator.
+
+     ![Drill Page - Lesson](https://user-images.githubusercontent.com/65342796/158052720-ef104746-0b46-4495-b67d-3fdaf54fa0ff.png)
+
+1. The lesson ends once the user types a certain number of words or letters. After the lesson ends, a pop-up box will appear to show the performance of the user.
+
+     ![Drill Page - Evaluation Result](https://user-images.githubusercontent.com/65342796/158052781-573096d1-0562-4078-8ad6-1c0f6575d863.png)
+
+### User Performance Page
+
+### Tutorial Page
